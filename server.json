@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.JuicyKebab/gbscout-mcp",
+  "description": "Compare eSIM data-plan prices across providers for 75+ travel destinations, with per-GB pricing and price history, via MCP.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/JuicyKebab/gbscout-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://gbscout.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gbscout.com/mcp"
+    }
+  ]
+}
