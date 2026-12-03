@@ -1,5 +1,7 @@
 # GBScout MCP server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/juicykebab/gbscout-mcp)](https://m8ven.ai/mcp/juicykebab/gbscout-mcp?s=readme)
+
 A hosted [Model Context Protocol](https://modelcontextprotocol.io/) server that gives AI assistants live access to eSIM data-plan prices, compared across providers for 75+ travel destinations, with per-GB and per-day pricing and price history.
 
 Data from [GBScout](https://gbscout.com) — 5 providers (Airalo, Holafly, Ubigi, Yesim, Saily), refreshed daily.
